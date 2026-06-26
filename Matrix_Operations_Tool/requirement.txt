@@ -1,0 +1,24 @@
+Matrix Operations Tool using NumPy
+
+Objective:
+Build an interactive Python application to perform matrix operations.
+
+Features:
+
+* Matrix Addition
+* Matrix Subtraction
+* Matrix Multiplication
+* Matrix Transpose
+* Determinant Calculation
+
+Technologies:
+
+* Python
+* NumPy
+
+Workflow:
+User Input → Operation Selection → Result Display
+
+Conclusion:
+Successfully implemented matrix operations with structured output and interactive interface.
+
